@@ -50,7 +50,14 @@ a customer portal) with a team of Claude agents:
 - **`notes/build-brief-template.md`** has the ten questions to answer before a build. If you start
   `/big-build` without a brief, Claude asks them for you.
 
-To use it on a product in its own folder, say **"install the build kit everywhere"** once in this
+## Writing that doesn't sound like AI: `avoid-ai-writing`
+
+A writing skill that finds and fixes the habits that make text sound machine-written (stock
+phrases, padding, every sentence the same length). Say "run avoid-ai-writing on this" on an
+email, a web page or a post. `/big-build` also runs it on every page and email a customer sees.
+It's by Conor Bronsdon (github.com/conorbronsdon/avoid-ai-writing), MIT license, included as is.
+
+To use the build kit and the writing skill on a product in its own folder, say **"install the build kit everywhere"** once in this
 folder, then restart Claude. Big builds use a lot of Claude usage, so a Max plan is worth it.
 
 ## How to talk to it
@@ -79,6 +86,7 @@ say so for that specific thing. Saying yes to a plan means Claude drafts it for 
 | `notes/` | Anything longer: checklists, scripts, call notes, price lists, how-tos. |
 | `.claude/commands/` | The `/hey-claude`, `/see-you-later`, `/plan-my-week` and `/big-build` commands. |
 | `.claude/agents/` | The four reviewer agents `/big-build` uses. |
+| `.claude/skills/avoid-ai-writing/` | The writing skill, with its MIT license. |
 | `notes/build-brief-template.md` | The questions to answer before a big build. |
 
 Every file is plain text. You can open and edit any of them yourself.

@@ -56,7 +56,8 @@ If I say "connect my second brain everywhere" (or similar):
 If I say "install the build kit everywhere" (or similar):
 1. Copy `.claude/commands/big-build.md` into `~/.claude/commands/` and every file in
    `.claude/agents/` into `~/.claude/agents/` (create the folders if needed). If a file with the
-   same name already exists there, ask before replacing it.
+   same name already exists there, ask before replacing it. Copy the folder
+   `.claude/skills/avoid-ai-writing/` into `~/.claude/skills/` the same way.
 2. Make sure the "connect my second brain everywhere" lines are in `~/.claude/CLAUDE.md`, so
    `/big-build` can find my memory and `notes/build-brief-template.md` from any folder.
 3. Tell me it's done and that `/big-build` now works in any folder after I restart Claude.
@@ -69,4 +70,6 @@ If I say "install the build kit everywhere" (or similar):
   calendar, payments, customer list).
 - Never put passwords or card numbers in these files.
 - Write in plain, complete sentences. No jargon unless I use it first.
+- Before I send or publish anything customers will read (emails, web pages, posts), run the
+  `avoid-ai-writing` skill on it.
 - If you're not sure what I mean, ask one short question instead of guessing.

@@ -41,6 +41,8 @@ inside the second brain; `build-runs/` lives in the product's folder.
    tablet and desktop width). Anything a customer touches is also checked by `review-customer`
    (reads it as the buyer). Run `review-simplify` on the plan before building and once at the end.
    The builder answers each reviewer item "done" or "declined, because ..." in `REVIEWS.md`.
+   Every page, email and message a customer reads also gets a pass with the `avoid-ai-writing`
+   skill before `review-customer` sees it.
 5. **Receipts, not claims.** Every piece has a folder `build-runs/<run>/<piece>/` with screenshots,
    `REVIEWS.md`, `NOTES.md`, `NEEDS-OWNER.md` (exact steps only the owner can do) and the test counts
    the builder measured. "It works" must name the file, link or command output that shows it.
