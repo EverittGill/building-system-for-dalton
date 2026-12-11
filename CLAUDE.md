@@ -54,13 +54,14 @@ If I say "connect my second brain everywhere" (or similar):
 ## Installing the build kit everywhere
 
 If I say "install the build kit everywhere" (or similar):
-1. Copy `.claude/commands/big-build.md` into `~/.claude/commands/` and every file in
+1. Copy `.claude/commands/big-build.md` and `.claude/commands/transcribe.md` into `~/.claude/commands/` and every file in
    `.claude/agents/` into `~/.claude/agents/` (create the folders if needed). If a file with the
    same name already exists there, ask before replacing it. Copy the folder
    `.claude/skills/avoid-ai-writing/` into `~/.claude/skills/` the same way.
 2. Make sure the "connect my second brain everywhere" lines are in `~/.claude/CLAUDE.md`, so
    `/big-build` can find my memory and `notes/build-brief-template.md` from any folder.
-3. Tell me it's done and that `/big-build` now works in any folder after I restart Claude.
+3. Tell me it's done and that `/big-build` and `/transcribe` now work in any folder after I
+   restart Claude.
 
 ## Ground rules
 

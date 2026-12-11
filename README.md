@@ -57,7 +57,18 @@ phrases, padding, every sentence the same length). Say "run avoid-ai-writing on 
 email, a web page or a post. `/big-build` also runs it on every page and email a customer sees.
 It's by Conor Bronsdon (github.com/conorbronsdon/avoid-ai-writing), MIT license, included as is.
 
-To use the build kit and the writing skill on a product in its own folder, say **"install the build kit everywhere"** once in this
+## Videos to text: `/transcribe`
+
+Type **`/transcribe`** with one or more links (YouTube, Instagram, TikTok and most public video
+pages) or video and audio files on your computer. It runs Whisper on your own Mac, so nothing is
+uploaded. You get a plain transcript, a version with timestamps, subtitles for a video editor, and
+the audio as an mp3 if you ask. Then tell Claude what to do with it: summarize it, pull the best
+quotes, turn it into a blog post or captions.
+
+It needs an Apple Silicon Mac (M1 or newer). The first time, Claude offers to install two free
+tools (uv and ffmpeg), and the first run downloads the speech model (under 1 GB).
+
+To use the build kit, the writing skill and `/transcribe` in any folder, say **"install the build kit everywhere"** once in this
 folder, then restart Claude. Big builds use a lot of Claude usage, so a Max plan is worth it.
 
 ## How to talk to it
@@ -84,7 +95,8 @@ say so for that specific thing. Saying yes to a plan means Claude drafts it for 
 | `memory/next-session.md` | The note `/see-you-later` leaves for the next `/hey-claude`. |
 | `memory/archive/` | Old notes, kept but not loaded every time. |
 | `notes/` | Anything longer: checklists, scripts, call notes, price lists, how-tos. |
-| `.claude/commands/` | The `/hey-claude`, `/see-you-later`, `/plan-my-week` and `/big-build` commands. |
+| `.claude/commands/` | The `/hey-claude`, `/see-you-later`, `/plan-my-week`, `/big-build` and `/transcribe` commands. |
+| `tools/transcribe.py` | The video-to-text tool `/transcribe` runs. |
 | `.claude/agents/` | The four reviewer agents `/big-build` uses. |
 | `.claude/skills/avoid-ai-writing/` | The writing skill, with its MIT license. |
 | `notes/build-brief-template.md` | The questions to answer before a big build. |
