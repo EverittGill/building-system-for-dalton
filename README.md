@@ -35,6 +35,24 @@ From then on, every work session starts with `/hey-claude` and ends with `/see-y
 **Always open Claude in this folder** (or do step 5). Claude's memory lives in the folder. If you open
 Claude somewhere else without step 5, it won't know who you are.
 
+## Building a whole product: `/big-build`
+
+This kit also includes the process for building something big (an app, a subscription service,
+a customer portal) with a team of Claude agents:
+
+- **`/big-build <what to build>`** plans the pieces with you, checks every account and key first,
+  gives each piece to its own builder agent, and ends with a plain hand-off note.
+- **Four reviewer agents** check the work before it counts as done:
+  - `review-tester` tries to break it and saves the proof.
+  - `review-design` screenshots every screen on phone, tablet and desktop.
+  - `review-customer` reads it as your buyer and says whether they would pay.
+  - `review-simplify` cuts what nobody asked for.
+- **`notes/build-brief-template.md`** has the ten questions to answer before a build. If you start
+  `/big-build` without a brief, Claude asks them for you.
+
+To use it on a product in its own folder, say **"install the build kit everywhere"** once in this
+folder, then restart Claude. Big builds use a lot of Claude usage, so a Max plan is worth it.
+
 ## How to talk to it
 
 Talk to it like an assistant who takes notes:
@@ -59,7 +77,9 @@ say so for that specific thing. Saying yes to a plan means Claude drafts it for 
 | `memory/next-session.md` | The note `/see-you-later` leaves for the next `/hey-claude`. |
 | `memory/archive/` | Old notes, kept but not loaded every time. |
 | `notes/` | Anything longer: checklists, scripts, call notes, price lists, how-tos. |
-| `.claude/commands/` | The `/hey-claude`, `/see-you-later` and `/plan-my-week` commands. |
+| `.claude/commands/` | The `/hey-claude`, `/see-you-later`, `/plan-my-week` and `/big-build` commands. |
+| `.claude/agents/` | The four reviewer agents `/big-build` uses. |
+| `notes/build-brief-template.md` | The questions to answer before a big build. |
 
 Every file is plain text. You can open and edit any of them yourself.
 
