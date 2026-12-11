@@ -18,7 +18,7 @@ There's one more for Sundays or Mondays: **`/plan-my-week`** picks the few thing
 ## Set it up (about 10 minutes)
 
 1. **Download this folder.** On this page, click the green **Code** button, then **Download ZIP**.
-   Open the ZIP. You'll get a folder called `second-brain-main`.
+   Open the ZIP. You'll get a folder called `building-system-for-dalton-main`.
 2. **Put it somewhere you'll keep it.** Move the folder to your Desktop or Documents and rename it,
    for example `My Business Brain`. Don't move or rename it again after setup, or Claude will lose track of it.
 3. **Open it in Claude.** Open the Claude desktop app, switch to **Code**, and choose that folder as
